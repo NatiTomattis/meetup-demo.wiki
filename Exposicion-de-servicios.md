@@ -1,0 +1,7 @@
+Como servicio testigo se instalara un servidor de DokuWiki obtenido del catalogo de Rancher, este expone una wiki a traves del puerto 80 del contenedor.
+
+Para acceder a DokuWiki se utilizara el servicio de load balancer que brinda rancher, que esta basado en HAproxy.
+Para proveer alta disponibilidad del balanceador se utilizara el stack keepalived del catalogo de rancher.
+
+## Utilizacion de keepalived 
+Se utilizara del catalogo de rancher el stack de keepalived, y se setean los parametros necesarios. En la capeta [balancer](../balancer) del repositorio se encuentra un ejemplo de las configuraciones utilizadas para instanciar el *stack*

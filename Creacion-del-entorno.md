@@ -1,7 +1,7 @@
 ### Instalacion del rancher server
 Seguir este [Tutorial](https://rancher.com/docs/rancher/v1.6/en/installing-rancher/installing-server)
 
-### Requerimientos del host:
+### Requerimientos del host
 - Sistema operativo Linux(cualquiera)
 - Docker instalado: debe estar en una version compatible al maestro a donde se va a asociar, esto se puede chequear en [Supported Docker Versions](https://rancher.com/docs/rancher/v1.6/en/hosts/#supported-docker-versions). 
 
