@@ -1,1 +1,1 @@
-holis
+Instalacion de nodos con el sistema operativo CoreOS(Container Linux).**Importante**: estos pasos NO son obligatorios, del mismo modo que se utiliza coreOS para los nodos se podria usar cualquier otro OS.
