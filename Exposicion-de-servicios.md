@@ -4,4 +4,4 @@ Para acceder a DokuWiki se utilizara el servicio de load balancer que brinda ran
 Para proveer alta disponibilidad del balanceador se utilizara el stack keepalived del catalogo de rancher.
 
 ## Utilizacion de keepalived 
-Se utilizara del catalogo de rancher el stack de keepalived, y se setean los parametros necesarios. En la capeta [balancer](../balancer) del repositorio se encuentra un ejemplo de las configuraciones utilizadas para instanciar el *stack*
+Se utilizara del catalogo de rancher el stack de keepalived, y se setean los parametros necesarios. En la capeta [balancer](../tree/master/balancer) del repositorio se encuentra un ejemplo de las configuraciones utilizadas para instanciar el *stack*
